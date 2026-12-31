@@ -1,0 +1,7 @@
+// 16-bit register / chip
+//
+#ifndef _16bit
+#define _16bit(in[16], out[16])
+// Made from two DMux chips and two And chips
+// (also could be built from 4 Not, 2 And, 2 DMux)
+End

@@ -1,0 +1,7 @@
+// Mux gate
+// sel, a, b -> out
+//
+#ifndef Mux
+#define Mux(sel=0, a=0, b=0, out=0)
+(out=(!sel&a)|(sel&b))
+End

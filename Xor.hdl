@@ -1,0 +1,7 @@
+// Xor gate
+// a, b -> out
+//
+#ifndef Xor
+#define Xor(a=0, b=0, out=0)
+(out=(!a&b)|(a&!b))
+End

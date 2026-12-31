@@ -1,0 +1,7 @@
+// Or gate
+// a, b -> out
+//
+#ifndef Or
+#define Or(a=0, b=0, out=0)
+(out=a|b)
+End

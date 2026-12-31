@@ -1,0 +1,6 @@
+// Multi-way gate
+//
+#ifndef MultiWay
+#define MultiWay(in[16], out[16], sel[4])
+// Built from 16 16-bit chips and a 4-way Mux
+End

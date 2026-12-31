@@ -1,0 +1,8 @@
+// DMux gate
+// in, sel -> a, b
+//
+#ifndef DMux
+#define DMux(in=0, sel=0, a=0, b=0)
+(a=!sel&in)
+(b=sel&in)
+End

@@ -1,0 +1,7 @@
+// Not gate
+// In -> Out
+//
+#ifndef Not
+#define Not(a=0, z=0)
+(a=!z)
+End

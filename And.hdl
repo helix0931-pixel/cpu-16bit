@@ -1,0 +1,7 @@
+// And gate
+// a, b -> out
+//
+#ifndef And
+#define And(a=0, b=0, out=0)
+(out=a&b)
+End
